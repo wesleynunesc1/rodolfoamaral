@@ -34,7 +34,6 @@ export const Footer: React.FC = () => {
               <li><a href="#diferenciais" className="hover:text-[#D9E4A8] transition-colors">Diferenciais</a></li>
               <li><a href="#para-quem-e" className="hover:text-[#D9E4A8] transition-colors">Para quem é o atendimento</a></li>
               <li><a href="#especialidades" className="hover:text-[#D9E4A8] transition-colors">Especialidades</a></li>
-              <li><a href="#depoimentos" className="hover:text-[#D9E4A8] transition-colors">Depoimentos de Mães</a></li>
               <li><a href="#faq" className="hover:text-[#D9E4A8] transition-colors">Perguntas Frequentes (FAQ)</a></li>
             </ul>
           </div>

@@ -20,10 +20,9 @@ export const About: React.FC = () => {
 
               <div className="relative rounded-3xl overflow-hidden shadow-xl border-2 border-[#1E4640]/15 bg-[#F7F6F2]">
                 <img
-                  src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=1000&auto=format&fit=crop"
+                  src="/foto-rodolfo.jpg"
                   alt="Dr. Rodolfo Amaral - Fisioterapeuta Pediátrico"
-                  className="w-full h-[400px] sm:h-[460px] object-cover object-top"
-                  referrerPolicy="no-referrer"
+                  className="w-full h-[400px] sm:h-[460px] object-cover object-center"
                 />
 
                 <div className="p-5 bg-[#12302B] text-[#F7F6F2]">

@@ -27,7 +27,6 @@ export const Header: React.FC = () => {
     { name: 'Diferenciais', href: '#diferenciais' },
     { name: 'Para quem é', href: '#para-quem-e' },
     { name: 'Especialidades', href: '#especialidades' },
-    { name: 'Depoimentos', href: '#depoimentos' },
     { name: 'Contato', href: '#contato' },
   ];
 

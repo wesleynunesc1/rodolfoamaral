@@ -5,7 +5,6 @@ import { About } from './components/About';
 import { Differentials } from './components/Differentials';
 import { TargetAudience } from './components/TargetAudience';
 import { Specialties } from './components/Specialties';
-import { Testimonials } from './components/Testimonials';
 import { FAQ } from './components/FAQ';
 import { ConversionCTA } from './components/ConversionCTA';
 import { Footer } from './components/Footer';
@@ -33,8 +32,7 @@ export default function App() {
         {/* 6. Especialidades / Serviços */}
         <Specialties />
 
-        {/* 7. Depoimentos de Mães */}
-        <Testimonials />
+
 
         {/* 8. Perguntas Frequentes (FAQ) */}
         <FAQ />
