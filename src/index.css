@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: #1E4640;
+    background-color: #F7F6F2;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.bg-deep-teal { background-color: #1E4640; }
+.text-deep-teal { color: #1E4640; }
+.border-deep-teal { border-color: #1E4640; }
+
+.bg-soft-mint { background-color: #7FB89F; }
+.text-soft-mint { color: #7FB89F; }
+.border-soft-mint { border-color: #7FB89F; }
+
+.bg-sage-green { background-color: #8FAE6E; }
+.text-sage-green { color: #8FAE6E; }
+
+.bg-pale-chartreuse { background-color: #D9E4A8; }
+.text-pale-chartreuse { color: #D9E4A8; }
+
+.bg-warm-white { background-color: #F7F6F2; }
+
+
+
